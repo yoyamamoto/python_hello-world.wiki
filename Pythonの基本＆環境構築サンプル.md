@@ -23,6 +23,7 @@ https://qiita.com/nnahito/items/ad1428a30738b3d93762
 
 ## 仮想環境構築 インストール
 - python 3.3以上から、vertualenvはpythonに組み込まれ、venvという仮想環境を構築できる。
+
     # python 3.6.8をインストール
     # Powershellで仮想環境を一時的に実行する方法
     Set-ExecutionPolicy RemoteSigned -Scope Process
