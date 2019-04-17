@@ -43,8 +43,9 @@ https://qiita.com/nnahito/items/ad1428a30738b3d93762
 
 https://www.tensorflow.org/install/pip
 
-# 進捗
+## 進捗
 - python標準機能venvで仮想環境を構築し、無事tensorflowをインストールできたとおもったら、アクセスが拒否されましたとエラーが出てきてオコ。
+- 201904016：tensorflowまでインストール。GUIモジュールtkinterでGUIのウィンドウを作成。
 
 # 問題点20190412
 - Win10 64bit、Python3.6.8のインストール時に、全ユーザ共通フォルダ/root/"program file"/へインストールすると、pipでパッケージをインストールした際に環境Pathが設定されない。
