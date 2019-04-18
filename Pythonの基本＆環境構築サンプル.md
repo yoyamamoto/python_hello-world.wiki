@@ -50,3 +50,7 @@ https://www.tensorflow.org/install/pip
 ## 問題点20190412
 - Win10 64bit、Python3.6.8のインストール時に、全ユーザ共通フォルダ/root/"program file"/へインストールすると、pipでパッケージをインストールした際に環境Pathが設定されない。
 - Win10 64bit、python3.6.8でvirtualenvをpipでインストールすると環境構築後の./ENV/Scripts/フォルダ内にactivateが生成されない。
+
+## pythonのアレコレ
+    # if __name__ == "__main__" という if文を使うことで、「この hello.py は python hello.py のように実行された（== importされたことで動作したのではない）」
+    if __name__ == "__main__":
