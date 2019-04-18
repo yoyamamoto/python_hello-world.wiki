@@ -19,7 +19,10 @@ https://docs.python.org/ja/3.6/library/tkinter.html#tkinter-modules
 https://pid123.blogspot.com/2017/08/python-gui-toolkit.html
 - PythonのTkinterを使ってみる
 https://qiita.com/nnahito/items/ad1428a30738b3d93762
-
+- __new__と__init__とメタクラスと
+https://qiita.com/FGtatsuro/items/49f907a809e53b874b18
+- Python の __new__ と__init__ ってなに？
+https://python.ms/sub/misc/init/#_1-init-%E3%81%A3%E3%81%A6%E3%81%AA%E3%81%AB%EF%BC%9F
 
 ## 仮想環境構築 インストール
 - python 3.3以上から、vertualenvはpythonに組み込まれ、venvという仮想環境を構築できる。
