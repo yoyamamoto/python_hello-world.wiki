@@ -1,0 +1,1 @@
+* Python + Selenium で Chrome の自動操作を一通りhttps://qiita.com/memakura/items/20a02161fa7e18d8a693
