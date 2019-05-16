@@ -12,13 +12,21 @@ openssl genrsa -rand rand.dat -des3 -o secret.key 2048
 5) 証明書と秘密鍵をサーバ側に組み込む
 
 
+> LPIC3 対策 OpenSSLメモ
+> https://qiita.com/sesame/items/fe91a93f37c4bb645a98
+
+> 自己証明書のhttpsサイトで証明書エラーを非表示にする手順
+> https://qiita.com/tukiyo3/items/f6592f9f99e363ed14bb
+
+> XAMPP for WindowsでSSLを有効にする
+> https://qiita.com/sutara79/items/21a068494bc3a08a4803
+
 ### こんな感じで使う
 ```
 $ openssl req -newkey rsa:2048 -keyout server.key -x509 -nodes -out ./server.crt -reqexts SAN -extensions SAN-config openssl-san.cnf -days 3650
 $ openssl req -new -key ./server.key -out ./server.csr -subj "/C=JP/ST=Tokyo/L=Tokyo/O=triple-h-inc/OU=Web/CN=localhost"
 
 ```
-
 
 ## opensslコマンド
 
@@ -47,10 +55,6 @@ openssl [オプション]
 | -out ファイル名 | 出力するCSRのファイル名 |
 | -text | 証明書要求をテキスト形式で表示 |
 | -x509 | X.509形式の証明書要求ファイルを作成 |
-
-> LPIC3 対策 OpenSSLメモ
-> https://qiita.com/sesame/items/fe91a93f37c4bb645a98
-
 
 ## 秘密鍵の生成
 ```
