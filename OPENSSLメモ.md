@@ -12,6 +12,14 @@ openssl genrsa -rand rand.dat -des3 -o secret.key 2048
 5) 証明書と秘密鍵をサーバ側に組み込む
 
 
+### こんな感じで使う
+```
+$ openssl req -newkey rsa:2048 -keyout server.key -x509 -nodes -out ./server.crt -reqexts SAN -extensions SAN-config openssl-san.cnf -days 3650
+$ openssl req -new -key ./server.key -out ./server.csr -subj "/C=JP/ST=Tokyo/L=Tokyo/O=triple-h-inc/OU=Web/CN=localhost"
+
+```
+
+
 ## opensslコマンド
 
 ```
@@ -28,3 +36,31 @@ openssl [オプション]
 | s_client | SSL/TLSプロトコルを使用して指定サーバに接続 |
 | s_server | SSL/TLSプロトコルを使用したサーバ動作 |
 | x509 | X.509 証明書データ管理 |
+
+### openssl reqのオプション
+| オプション | 説明 |
+----|---- 
+| -days 日数 | 証明書の有効期限 |
+| -in ファイル名 | 入力するCSRのファイル名 |
+| -key ファイル名 | 入力する秘密鍵のファイル名 |
+| -new | 新規のCSRファイルを作成 | 
+| -out ファイル名 | 出力するCSRのファイル名 |
+| -text | 証明書要求をテキスト形式で表示 |
+| -x509 | X.509形式の証明書要求ファイルを作成 |
+
+> LPIC3 対策 OpenSSLメモ
+> https://qiita.com/sesame/items/fe91a93f37c4bb645a98
+
+
+## 秘密鍵の生成
+```
+openssl genrsa [args] [numbit]
+```
+
+| 引数 | 説明 |
+---- | ----
+| -rand file:file:... | ファイルもしくはディレクトリの中のファイル群をランダムな数字を生成するために読み込む |
+| -out file | 秘密鍵を指定したファイル名で出力する |
+| -des | 暗号化にDESを使用 |
+| -des3 | 暗号化にTripleDESを使用 |
+| -idea | 暗号化にIDEAを使用。Debianのopensslコマンドにはない? |
