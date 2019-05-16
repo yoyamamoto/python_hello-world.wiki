@@ -10,3 +10,21 @@ openssl genrsa -rand rand.dat -des3 -o secret.key 2048
 4) 認証局が証明書を作成し、要求者に返送する。
 
 5) 証明書と秘密鍵をサーバ側に組み込む
+
+
+## opensslコマンド
+
+```
+openssl [サブコマンド] [オプション]
+openssl [オプション]
+```
+
+| サブコマンド | 説明 |
+----|---- 
+| ca | 認証局の証明書を管理 |
+| dgst | メッセージダイジェストを計算 |
+| genrsa | RSA秘密鍵を生成 |
+| req | Xn.509形式のCSRを管理 |
+| s_client | SSL/TLSプロトコルを使用して指定サーバに接続 |
+| s_server | SSL/TLSプロトコルを使用したサーバ動作 |
+| x509 | X.509 証明書データ管理 |
