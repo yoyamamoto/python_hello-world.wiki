@@ -21,6 +21,9 @@ openssl genrsa -rand rand.dat -des3 -o secret.key 2048
 > XAMPP for WindowsでSSLを有効にする
 > https://qiita.com/sutara79/items/21a068494bc3a08a4803
 
+> ローカル環境で SSL を有効にする（for XAMPP）←これが上手くいく
+> https://laraweb.net/environment/3722/
+
 ### こんな感じで使う
 ```
 $ openssl req -newkey rsa:2048 -keyout server.key -x509 -nodes -out ./server.crt -reqexts SAN -extensions SAN-config openssl-san.cnf -days 3650
